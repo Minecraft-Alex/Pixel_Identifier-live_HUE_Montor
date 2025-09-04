@@ -1,0 +1,1 @@
+{"monitor": {"left": 0, "top": 260, "width": 377, "height": 648}, "color_ranges": [{"name": "New Color", "lower_hsv": [0, 100, 100], "upper_hsv": [20, 255, 255]}], "detection_zones": [{"x": 141, "y": 243, "width": 94, "height": 162, "name": "Zone 1"}], "hotkey": "F2", "threshold": 10}
